@@ -19,6 +19,7 @@ No account. No API key. Works with ChatGPT, Claude, Gemini — any AI.
 | 📝 **`prompts/`** | A categorized prompt library: lecture→notes, readings→summary, notes→flashcards, ethical essay research, study planning. |
 | ⚖️ **`ETHICAL_USE.md`** | A clear, honest line between *using* AI and *cheating*. Read it. |
 | 📂 **`examples/`** | Real example output so you know what to expect. |
+| 📘 **`free-guide/`** | A free PDF guide — **"Save 10 Hours/Week"**: 10 workflows, 20 prompts, a 7-day plan. [Download it.](free-guide/AI-Student-Toolkit-Save-10-Hours.pdf) |
 
 ## Quick start
 
